@@ -7,6 +7,7 @@ import org.lessons.java.best.of.the.year.classes.Song;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 
 @Controller
@@ -60,6 +61,20 @@ public class PageController {
         return "movies/index";
     }
 
+    @GetMapping("/movies/{id}")
+    public String movie(@PathVariable int id, Model model) {
+
+        for (Movie movie : getBestMovies()) {
+
+            if (movie.getIdMovie() == id) {
+                model.addAttribute("movie", movie.getMovieTitle());
+                break;
+            }
+        }
+
+        return "movies/show";
+    }
+
     @GetMapping("/songs")
     public String songs(Model model) {
 
@@ -79,6 +94,20 @@ public class PageController {
         model.addAttribute("songs", songTitle);
 
         return "songs/index";
+    }
+
+    @GetMapping("/songs/{id}")
+    public String song(@PathVariable int id, Model model) {
+
+        for (Song song : getBestSongs()) {
+
+            if (song.getIdSong() == id) {
+                model.addAttribute("song", song.getSongTitle());
+                break;
+            }
+        }
+
+        return "songs/show";
     }
 
 }
