@@ -1,0 +1,35 @@
+package org.lessons.java.best.of.the.year.classes;
+
+import java.io.Serializable;
+
+public class Movie implements Serializable {
+
+    private int idMovie;
+    private String movieTitle;
+
+    public Movie() {
+
+    }
+
+    public Movie(int idMovie, String movieTitle) {
+        this.idMovie = idMovie;
+        this.movieTitle = movieTitle;
+    }
+
+    public int getIdMovie() {
+        return idMovie;
+    }
+
+    public void setIdMovie(int idMovie) {
+        this.idMovie = idMovie;
+    }
+
+    public String getMovieTitle() {
+        return movieTitle;
+    }
+
+    public void setMovieTitle(String movieTitle) {
+        this.movieTitle = movieTitle;
+    }
+
+}
