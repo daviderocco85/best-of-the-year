@@ -10,7 +10,7 @@
     <h1>I miei film preferiti</h1>
 
     <ul>
-        <li th:text="${movies}" />
+        <li th:each="movie : ${movies}" th:text="${movie.movieTitle}" />
     </ul>
 </body>
 
