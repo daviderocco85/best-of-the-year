@@ -15,9 +15,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 public class PageController {
 
     @GetMapping("/")
-    public String index(String name, Model model) {
+    public String home(String name, Model model) {
         model.addAttribute("name", "Davide");
-        return "index";
+        return "home";
     }
 
     private ArrayList<Movie> getBestMovies() {
