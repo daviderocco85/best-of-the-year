@@ -10,7 +10,7 @@
     <h1>Le mie canzoni preferite</h1>
 
     <ul>
-        <li th:text="${songs}" />
+        <li th:each="song : ${songs}" th:text="${song.songTitle}" />
     </ul>
 </body>
 
