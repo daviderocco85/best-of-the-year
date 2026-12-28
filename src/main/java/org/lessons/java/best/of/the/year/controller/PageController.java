@@ -17,7 +17,7 @@ import org.springframework.web.server.ResponseStatusException;
 public class PageController {
 
     @GetMapping("/")
-    public String home(String name, Model model) {
+    public String home(Model model) {
         model.addAttribute("name", "Davide");
         return "home";
     }
