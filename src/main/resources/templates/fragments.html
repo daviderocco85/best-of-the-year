@@ -5,12 +5,77 @@
     <th:block th:fragment="styles">
         <!--Bootstrap css-->
         <link th:rel="stylesheet" th:href="@{/webjars/bootstrap/5.3.3/css/bootstrap.min.css}" />
+        <!--Custom css-->
+        <link rel="stylesheet" th:href="@{/css/style.css}">
     </th:block>
 </head>
 
 <body>
 
+    <!-- Navbar -->
+    <nav th:fragment="navbar" class="d-flex align-items-center border-bottom border-dark bg-primary"
+        style="height: 76px;">
+
+        <div class="d-flex align-items-center border-end border-light h-100 px-4 text-white fw-bold"
+            style="width: 152px;">
+            Best of
+        </div>
+
+        <div class="d-flex align-items-center gap-2 px-3">
+
+            <a th:href="@{/movies}" class="btn btn-light nav-button">
+                Movies
+            </a>
+
+            <a th:href="@{/songs}" class="btn btn-light nav-button">
+                Songs
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- Card HomePage -->
+    <div th:fragment="featureCard(image, description)" class="card mx-auto border-primary shadow-sm"
+        style="width: 100%; max-width: 422px;">
+
+        <div class="d-flex justify-content-center align-items-center bg-info-subtle" style="height: 126px;">
+
+            <span class="fs-4 text-primary">image</span>
+
+        </div>
+
+        <div class="card-body d-flex align-items-center justify-content-center bg-white" style="height: 164px;">
+
+            <p class="card-text fs-4 mb-0 text-primary fw-semibold" th:text="${description}">
+                Lorem ipsum
+            </p>
+
+        </div>
+
+    </div>
+
+    <!--Liste film e canzoni -->
+    <a th:fragment="rankItem(id, title, type)" th:href="@{/{type}/{id}(type=${type}, id=${id})}"
+        class="list-group-item list-group-item-action text-center py-3 fs-5 rank-item" th:text="${title}">
+
+        Titolo
+
+    </a>
+
+    <!-- Link home torna alla home -->
+    <a th:fragment="homeLink" th:href="@{/}" class="btn btn-primary btn-home mt-4">
+        Torna alla Home
+    </a>
+
+    <!--Boostrap Js-->
+    <th:block th:fragment="scripts">
+        <script th:src="@{/bootstrap/js/bootstrap.bundle.min.js}">
+        </script>
+    </th:block>
 
 </body>
+
+
 
 </html>
