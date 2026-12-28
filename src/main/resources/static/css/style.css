@@ -1,0 +1,67 @@
+body {
+    background-color: #f1f5f9;
+}
+
+/* Navbar */
+.nav-button {
+    width: 116px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+    background-color: #cfe2ff;
+    color: #084298;
+    transform: translateY(-2px);
+}
+
+/* Card */
+.card {
+    border-width: 2px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Lista film e canzoni */
+.rank-list {
+    width: 300px;
+    max-width: 90%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.rank-item {
+    background-color: #ffffff;
+    color: #084298;
+    border: 1px solid #b6d4fe;
+    transition: all 0.2s ease;
+}
+
+.rank-item:hover {
+    background-color: #cfe2ff;
+    color: #084298;
+    padding-left: 20px !important;
+}
+
+/* Link home */
+.btn-home {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border: 1px solid #0d6efd;
+    padding: 10px 24px;
+    border-radius: 7px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-home:hover {
+    background-color: #084298;
+    color: #ffffff;
+    border-color: #084298;
+    transform: translateY(-2px);
+}
