@@ -50,21 +50,6 @@ public class PageController {
         return "movies/index";
     }
 
-    /*
-     * @GetMapping("/movies/{id}")
-     * public String movie(@PathVariable int id, Model model) {
-     * 
-     * for (Movie movie : getBestMovies()) {
-     * 
-     * if (movie.getIdMovie() == id) {
-     * model.addAttribute("movie", movie);
-     * break;
-     * }
-     * }
-     * 
-     * return "movies/show";
-     * }
-     */
     @GetMapping("/movies/{id}")
     public String movie(@PathVariable int id, Model model) {
 
@@ -86,22 +71,6 @@ public class PageController {
 
         return "songs/index";
     }
-
-    /*
-     * @GetMapping("/songs/{id}")
-     * public String song(@PathVariable int id, Model model) {
-     * 
-     * for (Song song : getBestSongs()) {
-     * 
-     * if (song.getIdSong() == id) {
-     * model.addAttribute("song", song);
-     * break;
-     * }
-     * }
-     * 
-     * return "songs/show";
-     * }
-     */
 
     @GetMapping("/songs/{id}")
     public String song(@PathVariable int id, Model model) {
