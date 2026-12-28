@@ -16,7 +16,7 @@ public class Song implements Serializable {
     }
 
     public int getIdSong() {
-        return idSong;
+        return this.idSong;
     }
 
     public void setIdSong(int idSong) {
@@ -24,7 +24,7 @@ public class Song implements Serializable {
     }
 
     public String getSongTitle() {
-        return songTitle;
+        return this.songTitle;
     }
 
     public void setSongTitle(String songTitle) {
