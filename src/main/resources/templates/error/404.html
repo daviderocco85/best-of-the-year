@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Risorsa non trovata</title>
+    <th:block th:replace="~{ fragments :: styles}" />
+</head>
+
+<body>
+    <div class="container-fluid p-0 min-vh-100 d-flex flex-column">
+
+        <main class="d-flex flex-column align-items-center flex-grow-1 pt-5 pb-5">
+
+            <h1 class="fs-4 fw-normal mb-3">
+                404 - Pagina non trovata
+            </h1>
+
+            <p class="mb-0">
+                La risorsa che stai cercando non esiste.
+            </p>
+
+            <!-- Link torna alla home -->
+            <div th:replace="~{fragments :: homeLink}" />
+        </main>
+    </div>
+</body>
+
+</html>
