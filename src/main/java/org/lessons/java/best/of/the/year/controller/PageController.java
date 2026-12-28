@@ -4,11 +4,13 @@ import java.util.ArrayList;
 
 import org.lessons.java.best.of.the.year.classes.Movie;
 import org.lessons.java.best.of.the.year.classes.Song;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.server.ResponseStatusException;
 
 @Controller
 @RequestMapping("/")
@@ -48,6 +50,21 @@ public class PageController {
         return "movies/index";
     }
 
+    /*
+     * @GetMapping("/movies/{id}")
+     * public String movie(@PathVariable int id, Model model) {
+     * 
+     * for (Movie movie : getBestMovies()) {
+     * 
+     * if (movie.getIdMovie() == id) {
+     * model.addAttribute("movie", movie);
+     * break;
+     * }
+     * }
+     * 
+     * return "movies/show";
+     * }
+     */
     @GetMapping("/movies/{id}")
     public String movie(@PathVariable int id, Model model) {
 
@@ -55,11 +72,11 @@ public class PageController {
 
             if (movie.getIdMovie() == id) {
                 model.addAttribute("movie", movie);
-                break;
+                return "movies/show";
             }
         }
 
-        return "movies/show";
+        throw new ResponseStatusException(HttpStatus.NOT_FOUND);
     }
 
     @GetMapping("/songs")
@@ -70,6 +87,22 @@ public class PageController {
         return "songs/index";
     }
 
+    /*
+     * @GetMapping("/songs/{id}")
+     * public String song(@PathVariable int id, Model model) {
+     * 
+     * for (Song song : getBestSongs()) {
+     * 
+     * if (song.getIdSong() == id) {
+     * model.addAttribute("song", song);
+     * break;
+     * }
+     * }
+     * 
+     * return "songs/show";
+     * }
+     */
+
     @GetMapping("/songs/{id}")
     public String song(@PathVariable int id, Model model) {
 
@@ -77,11 +110,11 @@ public class PageController {
 
             if (song.getIdSong() == id) {
                 model.addAttribute("song", song);
-                break;
+                return "songs/show";
             }
         }
 
-        return "songs/show";
+        throw new ResponseStatusException(HttpStatus.NOT_FOUND);
     }
 
 }
