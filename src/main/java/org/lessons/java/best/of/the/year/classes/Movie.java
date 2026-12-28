@@ -17,7 +17,7 @@ public class Movie implements Serializable {
     }
 
     public int getIdMovie() {
-        return idMovie;
+        return this.idMovie;
     }
 
     public void setIdMovie(int idMovie) {
@@ -25,7 +25,7 @@ public class Movie implements Serializable {
     }
 
     public String getMovieTitle() {
-        return movieTitle;
+        return this.movieTitle;
     }
 
     public void setMovieTitle(String movieTitle) {
