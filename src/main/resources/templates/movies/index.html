@@ -7,11 +7,38 @@
 </head>
 
 <body>
-    <h1>I miei film preferiti</h1>
 
-    <ul>
-        <li th:each="movie : ${movies}" th:text="${movie.movieTitle}" />
-    </ul>
+    <div class="container-fluid p-0 min-vh-100 d-flex flex-column">
+        <!-- Navbar -->
+        <div th:replace="~{fragments :: navbar}" />
+
+        <!--Contenuto-->
+        <main class="d-flex flex-column align-items-center flex-grow-1 pt-5 pb-5">
+            <h1 class="fs-4 fw-normal mb-3">
+                I miei film preferiti
+            </h1>
+
+            <!-- Lista Film -->
+            <div class="list-group rounded-0 rank-list">
+
+                <th:block th:each="movie : ${movies}">
+
+                    <div th:replace="~{fragments :: rankItem(
+                        ${movie.idMovie},
+                        ${movie.movieTitle},
+                        'movies'
+                    )}" />
+
+                </th:block>
+
+                <!-- Link torna alla home -->
+                <div th:replace="~{fragments :: homeLink}" />
+
+        </main>
+
+    </div>
+    <th:block th:replace="~{fragments :: scripts }" />
+
 </body>
 
 </html>
