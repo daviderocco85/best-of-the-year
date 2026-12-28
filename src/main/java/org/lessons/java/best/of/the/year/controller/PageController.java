@@ -54,7 +54,7 @@ public class PageController {
         for (Movie movie : getBestMovies()) {
 
             if (movie.getIdMovie() == id) {
-                model.addAttribute("movie", movie.getMovieTitle());
+                model.addAttribute("movie", movie);
                 break;
             }
         }
@@ -76,7 +76,7 @@ public class PageController {
         for (Song song : getBestSongs()) {
 
             if (song.getIdSong() == id) {
-                model.addAttribute("song", song.getSongTitle());
+                model.addAttribute("song", song);
                 break;
             }
         }
