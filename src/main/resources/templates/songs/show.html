@@ -7,9 +7,35 @@
 </head>
 
 <body>
-    <h1>Dettaglio canzone</h1>
 
-    <h3 th:text="${song}" />
+    <div class="container-fluid p-0 min-vh-100 d-flex flex-column">
+        <!-- Navbar -->
+        <div th:replace="~{fragments :: navbar}" />
+
+        <!-- Contenuto -->
+        <main class="d-flex flex-column align-items-center flex-grow-1 pt-5">
+
+            <h1 class="fs-4 fw-normal mb-4">
+                Dettaglio canzone
+            </h1>
+
+            <div class="card rounded-0 border border-dark text-center" style="width: 30%;">
+
+                <div class="card-body">
+                    <!-- Titolo canzone -->
+                    <h2 class="fs-4" th:text="${song.songTitle}" />
+
+                </div>
+
+            </div>
+
+            <!-- Link torna alla lista canzoni -->
+            <a th:href="@{/songs}" class="btn btn-primary btn-home mt-4">
+                Torna alle canzoni
+            </a>
+        </main>
+    </div>
+    <th:block th:replace="~{fragments :: scripts }" />
 </body>
 
 </html>
