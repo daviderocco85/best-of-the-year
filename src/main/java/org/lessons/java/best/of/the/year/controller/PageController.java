@@ -25,9 +25,12 @@ public class PageController {
     private ArrayList<Movie> getBestMovies() {
         ArrayList<Movie> movies = new ArrayList<>();
 
-        movies.add(new Movie(1, "Una poltrona per due"));
-        movies.add(new Movie(2, "Il gladiatore"));
-        movies.add(new Movie(3, "Il signore degli anelli"));
+        movies.add(new Movie(1, "Una poltrona per due",
+                "E' un film del 1983 diretto da John Landis e interpretato da Dan Aykroyd, Eddie Murphy e Jamie Lee Curtis."));
+        movies.add(new Movie(2, "Il gladiatore",
+                "E' un film del 2000, vincitore di molti premi oscar, diretto da Ridley Scott e interpretato da Russell Crowe, Joaquin Phoenix, Connie Nielsen, Oliver Reed, Derek Jacobi, Djimon Hounsou e Richard Harris."));
+        movies.add(new Movie(3, "Il signore degli anelli - La compagnia dell'anello",
+                "E' un film del 2001, vincitore di 4 premi oscar, diretto da Peter Jackson e interpretato da Elijah Wood, Ian McKellen, Liv Tyler, Viggo Mortensen, Sean Astin, Cate Blanchett."));
 
         return movies;
     }
@@ -35,9 +38,12 @@ public class PageController {
     private ArrayList<Song> getBestSongs() {
         ArrayList<Song> songs = new ArrayList<>();
 
-        songs.add(new Song(1, "Don't stop me now"));
-        songs.add(new Song(2, "One"));
-        songs.add(new Song(3, "Un senso"));
+        songs.add(new Song(1, "Don't stop me now",
+                "E' un singolo del gruppo musicale rock britannico Queen, scritto e composto da Freddie Mercury, pubblicato nel gennaio 1979"));
+        songs.add(new Song(2, "One",
+                "E' un singolo del gruppo musicale rock irlandese U2 scritto e composta da Bono Vox, pubblicato nel marzo 1992"));
+        songs.add(new Song(3, "Un senso",
+                "E' un singolo scritto e composto da Saverio Grandi, Gaetano Curreri e cantato da Vasco Rossi, pubblicato nell'aprile 2004"));
 
         return songs;
     }
