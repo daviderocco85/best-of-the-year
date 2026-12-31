@@ -23,8 +23,12 @@
 
                 <div class="card-body">
                     <!-- Titolo canzone -->
-                    <h2 class="fs-4" th:text="${song.songTitle}" />
-
+                    <h2 class="fs-4  mb-4" th:text="${song.songTitle}" />
+                    <!-- Descrizione canzone-->
+                    <p class="mb-0">
+                        <strong class="d-block mb-2">Descrizione canzone:</strong>
+                        <span th:text="${song.songDescription}" />
+                    </p>
                 </div>
 
             </div>
