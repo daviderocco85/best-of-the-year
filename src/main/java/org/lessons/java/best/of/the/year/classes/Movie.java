@@ -6,14 +6,16 @@ public class Movie implements Serializable {
 
     private int idMovie;
     private String movieTitle;
+    private String movieDescription;
 
     public Movie() {
 
     }
 
-    public Movie(int idMovie, String movieTitle) {
+    public Movie(int idMovie, String movieTitle, String movieDescription) {
         this.idMovie = idMovie;
         this.movieTitle = movieTitle;
+        this.movieDescription = movieDescription;
     }
 
     public int getIdMovie() {
@@ -30,6 +32,14 @@ public class Movie implements Serializable {
 
     public void setMovieTitle(String movieTitle) {
         this.movieTitle = movieTitle;
+    }
+
+    public String getMovieDescription() {
+        return this.movieDescription;
+    }
+
+    public void setMovieDescription(String movieDescription) {
+        this.movieDescription = movieDescription;
     }
 
 }
