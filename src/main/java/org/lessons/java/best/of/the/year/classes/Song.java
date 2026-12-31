@@ -6,13 +6,15 @@ public class Song implements Serializable {
 
     private int idSong;
     private String songTitle;
+    private String songDescription;
 
     public Song() {
     }
 
-    public Song(int idSong, String songTitle) {
+    public Song(int idSong, String songTitle, String songDescription) {
         this.idSong = idSong;
         this.songTitle = songTitle;
+        this.songDescription = songDescription;
     }
 
     public int getIdSong() {
@@ -29,6 +31,14 @@ public class Song implements Serializable {
 
     public void setSongTitle(String songTitle) {
         this.songTitle = songTitle;
+    }
+
+    public String getSongDescription() {
+        return this.songDescription;
+    }
+
+    public void setSongDescription(String songDescription) {
+        this.songDescription = songDescription;
     }
 
 }
