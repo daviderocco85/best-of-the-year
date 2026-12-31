@@ -23,8 +23,12 @@
 
                 <div class="card-body">
                     <!-- Titolo film -->
-                    <h2 class="fs-4" th:text="${movie.movieTitle}" />
-
+                    <h2 class="fs-4 mb-4" th:text="${movie.movieTitle}" />
+                    <!--Descrizione film -->
+                    <p class="mb-0">
+                        <strong class="d-block mb-2">Descrizione film:</strong>
+                        <span th:text="${movie.movieDescription}" />
+                    </p>
                 </div>
 
             </div>
